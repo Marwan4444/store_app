@@ -1,4 +1,4 @@
-# store_app
+# Minimal_Store
 
 A new Flutter project.
 
