@@ -37,11 +37,6 @@ A complete Flutter e-commerce application with authentication, product managemen
 
 ---
 
-## 🚀 Getting Started
-
-1. **Clone the repo**
-   ```bash
-   git clone https://github.com/marawn444/minimal_store.git
    
 ## 🔗 LinkedIn Post
 📢 Check out my post about this project on  
