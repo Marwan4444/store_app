@@ -25,9 +25,13 @@ A complete Flutter e-commerce application with authentication, product managemen
 ---
 
 ## 📱 Screenshots
-![details_prodcut](https://github.com/user-attachments/assets/b54ab955-0a2a-4bca-b74a-d49549e674ef)
-
-
+![cart](https://github.com/user-attachments/assets/831989e4-c758-40f9-bb81-3d444bbe459f)
+![login](https://github.com/user-attachments/assets/3d0f56ef-9443-46a5-beff-222c38643bea)
+![home_dark](https://github.com/user-attachments/assets/7feb9828-eee5-458b-9cca-08bf8f541ae3)
+![home](https://github.com/user-attachments/assets/c4cb0fef-d5bb-4da3-a5b8-134bff0c3d6e)
+![favorites](https://github.com/user-attachments/assets/f767a18d-df7d-4331-afe8-91e616776750)
+![drawer](https://github.com/user-attachments/assets/84ca5df8-366e-4f55-9f5f-66a85990b375)
+![product_details](https://github.com/user-attachments/assets/08f484df-abd7-4f4e-9d1a-fdc3fa1f0174)
 
 ---
 
@@ -35,4 +39,8 @@ A complete Flutter e-commerce application with authentication, product managemen
 
 1. **Clone the repo**
    ```bash
-   git clone https://github.com/username/minimal_store.git
+   git clone https://github.com/marawn444/minimal_store.git
+   
+## 🔗 LinkedIn Post
+📢 Check out my post about this project on  
+👉 [**LinkedIn**](https://www.linkedin.com/posts/marwanelhebishy_flutter-cubit-firebase-activity-7375231203106443264-mFcY?utm_source=share&utm_medium=member_desktop&rcm=ACoAACyy2JoB31jN8vW03-Xq0O8yKcE_TOoS1O0)
