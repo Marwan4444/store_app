@@ -25,6 +25,8 @@ A complete Flutter e-commerce application with authentication, product managemen
 ---
 
 ## 📱 Screenshots
+<img width="389" height="825" alt="Picture1" src="https://github.com/user-attachments/assets/c654846b-e27b-4ec8-ad86-23f908300ff7" />
+
 <p align="center">
   <img src=<img width="389" height="825" alt="Picture1" src="https://github.com/user-attachments/assets/b9fc92e3-81f7-404a-a2b6-63efda34993e" />
  width="200" />
